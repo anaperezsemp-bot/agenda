@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T07:36:31+00:00",
+ "generado": "2026-11-29T20:37:39+00:00",
  "salas": [
   {
    "sala": "Café La Palma",
@@ -19,7 +19,7 @@
   {
    "sala": "Maravillas Club",
    "conciertos": 5,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "error": null
   }
  ]
 }
