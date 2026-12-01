@@ -1,0 +1,19 @@
+{
+ "titulo": "CANÁ: TEATRO POR AGUA",
+ "fecha": "2026-12-13",
+ "hora": "20:00",
+ "precio_min": 12.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://entradas.cafelapalma.com/l-aranna-23-dic-madrid-entradas",
+ "url": "https://cafelapalma.com/programacion/cana-teatro-por-agua/",
+ "imagen": "https://cafelapalma.com/wp-content/uploads/2026/11/Teatro-por-Agua_Rivendell_2-002.jpeg",
+ "generos": [],
+ "descripcion": "@ \n\nRivendell Teatro Solidario presenta el concierto de presentación de las canciones del musical Caná: una boda en tres actos, una emocionante reinterpretación del conocido pasaje de las bodas de Caná.\n\nEl espectáculo sumerge al espectador en una tensión constante entre la arrogancia y la humildad. La trama gira en torno a un banquete nupcial marcado por un profundo conflicto de intereses: de un lado, la familia de la novia, de condición humilde y sometida a una fuerte presión social; del otro, la familia del novio, liderada por un patriarca decidido a imponer su dominio y autoridad a través del poder del dinero.\n\nUna cita imprescindible para disfrutar de la música en directo, la emoción y la reflexión sobre los valores humanos.",
+ "categorias": [
+  "Concierto",
+  "Teatro"
+ ],
+ "sala": "cafe-la-palma",
+ "id": "cafe-la-palma-2026-12-13-cana-teatro-por-agua"
+}

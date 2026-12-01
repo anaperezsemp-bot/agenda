@@ -5,8 +5,8 @@
  "precio_min": 5.0,
  "precio_max": 10.0,
  "agotado": false,
- "url_entradas": "https://www.maravillasclub.com/apoyo-positivo-evento-benefico/",
- "url": "https://www.maravillasclub.com/apoyo-positivo-evento-benefico/",
+ "url_entradas": "http://www.maravillasclub.com/apoyo-positivo-evento-benefico/",
+ "url": "http://www.maravillasclub.com/apoyo-positivo-evento-benefico/",
  "imagen": null,
  "generos": [
   "Pop"
