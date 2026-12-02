@@ -5,8 +5,8 @@
  "precio_min": 15.0,
  "precio_max": 18.0,
  "agotado": false,
- "url_entradas": "http://www.maravillasclub.com/mazo-estrella-fugaz/",
- "url": "http://www.maravillasclub.com/mazo-estrella-fugaz/",
+ "url_entradas": "https://www.maravillasclub.com/mazo-estrella-fugaz/",
+ "url": "https://www.maravillasclub.com/mazo-estrella-fugaz/",
  "imagen": null,
  "generos": [
   "Indie",
