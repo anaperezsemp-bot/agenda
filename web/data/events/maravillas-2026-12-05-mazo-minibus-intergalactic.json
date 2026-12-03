@@ -5,8 +5,8 @@
  "precio_min": 15.0,
  "precio_max": 18.0,
  "agotado": false,
- "url_entradas": "https://www.maravillasclub.com/mazo-minibus-intergalactic/",
- "url": "https://www.maravillasclub.com/mazo-minibus-intergalactic/",
+ "url_entradas": "http://www.maravillasclub.com/mazo-minibus-intergalactic/",
+ "url": "http://www.maravillasclub.com/mazo-minibus-intergalactic/",
  "imagen": null,
  "generos": [
   "Indie",

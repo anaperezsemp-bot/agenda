@@ -1,0 +1,21 @@
+{
+ "titulo": "METEORA",
+ "fecha": "2027-02-12",
+ "hora": "21:30",
+ "precio_min": 10.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/meteora-linkin-park-tributo/",
+ "url": "https://elperroclub.es/evento/meteora-linkin-park-tributo/",
+ "imagen": "https://elperroclub.es/wp-content/uploads/2026/12/meteora-277.png",
+ "generos": [
+  "Tributo"
+ ],
+ "descripcion": "METEORA llega a El Perro con un potente homenaje a Linkin Park, reviviendo la energía, la intensidad y la emoción que hicieron de la banda liderada por Chester Bennington un referente del rock alternativo.\n\nUn directo cargado de fuerza, guitarras contundentes y grandes canciones para volver a disfrutar de la música de Linkin Park.\n\n21:30 h | Anticipada: 10 € · Taquilla: 12 €",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-02-12-meteora"
+}
