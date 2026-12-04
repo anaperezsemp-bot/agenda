@@ -1,0 +1,18 @@
+{
+ "titulo": "LAVANDA ROMERO",
+ "fecha": "2027-04-02",
+ "hora": "21:00",
+ "precio_min": 12.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://entradas.cafelapalma.com/lavanda-romero-02-abr-madrid-entradas",
+ "url": "https://cafelapalma.com/programacion/lavanda-romero/",
+ "imagen": "https://cafelapalma.com/wp-content/uploads/2026/12/vertical.jpg",
+ "generos": [],
+ "descripcion": "@ \n\n + gg Anticipada | 15€ Taquilla\n\nLavanda Romero es la unión entre rock y familia. \n\nTres hermanos y su primo de Barcelona que decidieron juntarse para crear “Una banda como las de antes”, pero aportando frescura al panorama con su sonido pop-rock carismático y desenfadado. \n\nSu deseo genuino de compartir y conectar les lleva a crear himnos de los que te hacen dejarte la voz en los conciertos.",
+ "categorias": [
+  "Concierto"
+ ],
+ "sala": "cafe-la-palma",
+ "id": "cafe-la-palma-2027-04-02-lavanda-romero"
+}
