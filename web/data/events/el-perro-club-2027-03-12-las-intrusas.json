@@ -1,0 +1,22 @@
+{
+ "titulo": "LAS INTRUSAS",
+ "fecha": "2027-03-12",
+ "hora": "21:30",
+ "precio_min": 8.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/las-intrusas-pop-punk/",
+ "url": "https://elperroclub.es/evento/las-intrusas-pop-punk/",
+ "imagen": "https://elperroclub.es/wp-content/uploads/2026/11/12-03_LasIntrusas_web.jpg",
+ "generos": [
+  "Pop",
+  "Punk"
+ ],
+ "descripcion": "Somos Las Intrusas, una girlband formada en Madrid en 2025 con un estilo Pop Punk directo y descarado, venimos a sacar toda nuestra rabia sin pedir permiso.\n\n21:30 hs.\n\nEntradas con consumición.\n\nAnticipadas desde 8€ / Taquilla 12€",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-03-12-las-intrusas"
+}
