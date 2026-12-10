@@ -1,0 +1,22 @@
+{
+ "titulo": "NIVEL ZERO + LARA PLAZA",
+ "fecha": "2027-01-29",
+ "hora": "21:00",
+ "precio_min": 11.0,
+ "precio_max": 15.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/nivel-zero-lara-plaza-rock-alternativo-soft-pop/",
+ "url": "https://elperroclub.es/evento/nivel-zero-lara-plaza-rock-alternativo-soft-pop/",
+ "imagen": "https://elperroclub.es/wp-content/uploads/2026/12/29-01_NivelLaraPlaza_web-1.png",
+ "generos": [
+  "Rock",
+  "Pop"
+ ],
+ "descripcion": "Nivel Zero es un power trío madrileño de rock alternativo en castellano. Su sonido se construye sobre riffs contundentes que combinan la energía del rock alternativo de los 90 con una producción y una identidad propias. Nivel Zero apuesta por un rock directo, con potencia, melodía y emoción que se traslada al escenario con un formato de trío compacto y sin artificios.\n\n21:00 hs. Anticipadas 11€ – Taquilla 15€",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-01-29-nivel-zero-lara-plaza"
+}
