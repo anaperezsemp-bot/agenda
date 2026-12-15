@@ -1,0 +1,16 @@
+{
+ "titulo": "Hermanos Martínez",
+ "fecha": "2027-04-01",
+ "hora": "21:00",
+ "precio_min": null,
+ "precio_max": null,
+ "agotado": false,
+ "url_entradas": "https://www.entradas.com/event/hermanos-martinez-sala-la-riviera-22493443/",
+ "url": "https://salariviera.com/event/hermanos-martinez-2/",
+ "imagen": "https://salariviera.com/wp-content/uploads/2026/12/2027-04012027-HERMANOS-MARTINEZ-scaled.png",
+ "generos": [],
+ "descripcion": "",
+ "categorias": [],
+ "sala": "la-riviera",
+ "id": "la-riviera-2027-04-01-hermanos-martinez"
+}
