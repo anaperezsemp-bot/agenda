@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-16T08:39:20+00:00",
+ "generado": "2026-12-16T21:09:28+00:00",
  "salas": [
   {
    "sala": "Café La Palma",
-   "conciertos": 22,
+   "conciertos": 24,
    "error": null
   },
   {
    "sala": "La Riviera",
-   "conciertos": 94,
+   "conciertos": 100,
    "error": null
   },
   {
    "sala": "El Perro Club",
-   "conciertos": 37,
+   "conciertos": 38,
    "error": null
   },
   {

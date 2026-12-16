@@ -1,0 +1,18 @@
+{
+ "titulo": "SAFREE",
+ "fecha": "2027-04-14",
+ "hora": "21:00",
+ "precio_min": 12.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://entradas.cafelapalma.com/safree-14-abr-madrid-entradas",
+ "url": "https://cafelapalma.com/programacion/safree/",
+ "imagen": "https://cafelapalma.com/wp-content/uploads/2026/12/FRONT-SAFREE.webp",
+ "generos": [],
+ "descripcion": "@ \n\n + gg | 15€ Taquilla\n\nSafree vuelve a los escenarios tras dos años de silencio para presentar ESCALOFRÍO, su nuevo álbum, con producciones de Doreste, Carlos Almazán y Griffe Loner, entre otros.\n\nUn directo en formato banda donde sonarán sus últimos singles y un repaso imprescindible a las canciones que celebran sus 20 años de carrera. Una noche para sentirlo en vivo. ¡Consigue ya tus entradas!",
+ "categorias": [
+  "Concierto"
+ ],
+ "sala": "cafe-la-palma",
+ "id": "cafe-la-palma-2027-04-14-safree"
+}

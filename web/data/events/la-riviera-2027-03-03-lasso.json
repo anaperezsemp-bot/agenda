@@ -1,0 +1,16 @@
+{
+ "titulo": "Lasso",
+ "fecha": "2027-03-03",
+ "hora": "21:00",
+ "precio_min": null,
+ "precio_max": null,
+ "agotado": false,
+ "url_entradas": "https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-madrid",
+ "url": "https://salariviera.com/event/lasso/",
+ "imagen": "https://salariviera.com/wp-content/uploads/2026/12/2027-03032027-LASSO-scaled.png",
+ "generos": [],
+ "descripcion": "",
+ "categorias": [],
+ "sala": "la-riviera",
+ "id": "la-riviera-2027-03-03-lasso"
+}

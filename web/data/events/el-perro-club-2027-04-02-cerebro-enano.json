@@ -1,0 +1,21 @@
+{
+ "titulo": "CEREBRO ENANO",
+ "fecha": "2027-04-02",
+ "hora": "21:30",
+ "precio_min": 10.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/cerebro-enano-rock-del-rio-de-la-plata/",
+ "url": "https://elperroclub.es/evento/cerebro-enano-rock-del-rio-de-la-plata/",
+ "imagen": "https://elperroclub.es/wp-content/uploads/2026/12/CERERBRO-ENANO-277.png",
+ "generos": [
+  "Rock"
+ ],
+ "descripcion": "Cerebro Enano es proyecto que rinde homenaje al mejor rock del Río de la Plata, recorriendo algunos de los grandes referentes del rock argentino y uruguayo, con una propuesta pensada para conectar con el público a través de canciones emblemáticas.\n\n21:30 hs. Anticipadas 10€ – Taquilla 12€",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-04-02-cerebro-enano"
+}
