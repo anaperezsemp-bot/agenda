@@ -1,5 +1,5 @@
 {
- "titulo": "Cariño",
+ "titulo": "Cariño (Cambio de Sala)",
  "fecha": "2027-01-07",
  "hora": "21:00",
  "precio_min": null,
@@ -12,5 +12,5 @@
  "descripcion": "",
  "categorias": [],
  "sala": "la-riviera",
- "id": "la-riviera-2027-01-07-carino"
+ "id": "la-riviera-2027-01-07-carino-cambio-de-sala"
 }
