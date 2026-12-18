@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-18T12:54:51+00:00",
+ "generado": "2026-12-18T22:06:52+00:00",
  "salas": [
   {
    "sala": "Café La Palma",
    "conciertos": 26,
-   "error": null
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='cafelapalma.com', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-18 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cafelapalma.com', port=443) at 0x7f10ca118110>, 'Connection to cafelapalma.com timed out. (connect timeout=30)'))"
   },
   {
    "sala": "La Riviera",
@@ -19,7 +19,7 @@
   {
    "sala": "Maravillas Club",
    "conciertos": 5,
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  ]
 }
