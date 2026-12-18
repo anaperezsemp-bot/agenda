@@ -1,0 +1,16 @@
+{
+ "titulo": "Samuraï",
+ "fecha": "2027-05-26",
+ "hora": "21:00",
+ "precio_min": null,
+ "precio_max": null,
+ "agotado": false,
+ "url_entradas": "https://www.ticketmaster.es/event/samurai-el-rastro-del-amarre-entradas/66026105?language=en-us",
+ "url": "https://salariviera.com/event/samurai-3/",
+ "imagen": "https://salariviera.com/wp-content/uploads/2026/12/2027-05262027-SAMURAI-1-scaled.png",
+ "generos": [],
+ "descripcion": "",
+ "categorias": [],
+ "sala": "la-riviera",
+ "id": "la-riviera-2027-05-26-samurai"
+}

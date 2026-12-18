@@ -5,8 +5,8 @@
  "precio_min": 15.0,
  "precio_max": 18.0,
  "agotado": false,
- "url_entradas": "https://www.maravillasclub.com/matt-eliott/",
- "url": "https://www.maravillasclub.com/matt-eliott/",
+ "url_entradas": "http://www.maravillasclub.com/matt-eliott/",
+ "url": "http://www.maravillasclub.com/matt-eliott/",
  "imagen": null,
  "generos": [
   "Indie",

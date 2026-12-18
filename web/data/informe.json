@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T05:30:51+00:00",
+ "generado": "2026-12-18T12:54:51+00:00",
  "salas": [
   {
    "sala": "Café La Palma",
@@ -8,7 +8,7 @@
   },
   {
    "sala": "La Riviera",
-   "conciertos": 101,
+   "conciertos": 105,
    "error": null
   },
   {
