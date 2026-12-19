@@ -5,8 +5,8 @@
  "precio_min": 10.0,
  "precio_max": 14.0,
  "agotado": false,
- "url_entradas": "http://www.maravillasclub.com/imnotcold/",
- "url": "http://www.maravillasclub.com/imnotcold/",
+ "url_entradas": "https://www.maravillasclub.com/imnotcold/",
+ "url": "https://www.maravillasclub.com/imnotcold/",
  "imagen": null,
  "generos": [
   "Electrónica",

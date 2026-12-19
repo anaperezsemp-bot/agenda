@@ -5,8 +5,8 @@
  "precio_min": 6.0,
  "precio_max": 8.0,
  "agotado": false,
- "url_entradas": "http://www.maravillasclub.com/the-atomic-vipers/",
- "url": "http://www.maravillasclub.com/the-atomic-vipers/",
+ "url_entradas": "https://www.maravillasclub.com/the-atomic-vipers/",
+ "url": "https://www.maravillasclub.com/the-atomic-vipers/",
  "imagen": null,
  "generos": [
   "Blues",
