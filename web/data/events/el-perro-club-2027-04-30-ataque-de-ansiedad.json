@@ -1,0 +1,22 @@
+{
+ "titulo": "ATAQUE DE ANSIEDAD",
+ "fecha": "2027-04-30",
+ "hora": "21:30",
+ "precio_min": 10.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/ataque-de-ansiedad-rock-urbano-power-pop/",
+ "url": "https://elperroclub.es/evento/ataque-de-ansiedad-rock-urbano-power-pop/",
+ "imagen": "https://elperroclub.es/wp-content/uploads/2026/12/ataque-de-ansiedad-277.png",
+ "generos": [
+  "Rock",
+  "Pop"
+ ],
+ "descripcion": "Hay muchas formas de gestionar la ansiedad. Nosotros preferimos enchufar las guitarras.\n\nAtaque de Ansiedad nace en 2018 cuando cuatro amigos con gustos musicales bastante diferentes deciden hacer ruido juntos. Desde entonces, disparan canciones propias a medio camino entre el punk-rock y el power pop, compuestas como si fuera la primera vez y tocadas como si fuera la última.\n\nEn directo, distorsión, melodías, algún que otro momento de calma y versiones que pasan por la trituradora del rock.\n\nEl viernes 30 de abril tenemos terapia de grupo en El Perro de la Parte de Atrás del Coche. Estáis todos invitados.\n\n21:30 hs. Anticipadas 10€ – Taquilla 12€",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-04-30-ataque-de-ansiedad"
+}
