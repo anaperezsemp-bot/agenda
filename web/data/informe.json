@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-20T21:42:14+00:00",
+ "generado": "2026-12-21T05:49:00+00:00",
  "salas": [
   {
    "sala": "Café La Palma",
-   "conciertos": 24,
+   "conciertos": 23,
    "error": null
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "sala": "El Perro Club",
-   "conciertos": 32,
+   "conciertos": 31,
    "error": null
   },
   {
