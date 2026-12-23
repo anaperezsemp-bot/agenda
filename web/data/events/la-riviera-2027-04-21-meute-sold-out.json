@@ -1,10 +1,10 @@
 {
- "titulo": "Meute",
+ "titulo": "Meute (Sold Out)",
  "fecha": "2027-04-21",
  "hora": "20:00",
  "precio_min": null,
  "precio_max": null,
- "agotado": false,
+ "agotado": true,
  "url_entradas": "https://feverup.com/m/645847",
  "url": "https://salariviera.com/event/meute/",
  "imagen": "https://salariviera.com/wp-content/uploads/2026/07/2027-04212027-MEUTE.png",
@@ -12,5 +12,5 @@
  "descripcion": "",
  "categorias": [],
  "sala": "la-riviera",
- "id": "la-riviera-2027-04-21-meute"
+ "id": "la-riviera-2027-04-21-meute-sold-out"
 }

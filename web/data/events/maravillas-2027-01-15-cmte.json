@@ -1,0 +1,40 @@
+{
+ "titulo": "CMTe",
+ "fecha": "2027-01-15",
+ "hora": "21:30",
+ "precio_min": 10.0,
+ "precio_max": 14.0,
+ "agotado": false,
+ "url_entradas": "https://www.maravillasclub.com/cmte/",
+ "url": "https://www.maravillasclub.com/cmte/",
+ "imagen": null,
+ "generos": [
+  "Hip hop"
+ ],
+ "descripcion": "Viernes 15 de enero de 2027 • CMTe • Anticipada 10€ + gastos, taquilla 14€ Apertura de puertas 21h, concierto 21:30h CMTe…\n\nContinuar leyendo “CMTe”…\nThe post CMTe appeared first on Maravillas Club.",
+ "categorias": [
+  "Conciertos",
+  "alternativa",
+  "barrio de Malasaña",
+  "CMTe",
+  "concierto",
+  "conciertos",
+  "conciertos en Madrid",
+  "conciertos en Malasaña",
+  "en vivo",
+  "hip hop",
+  "live music",
+  "Madrid",
+  "madrid en vivo",
+  "malasaña",
+  "Maravillas",
+  "Maravillas Club",
+  "música en directo",
+  "musica en vivo",
+  "rap",
+  "urban",
+  "urbana"
+ ],
+ "sala": "maravillas",
+ "id": "maravillas-2027-01-15-cmte"
+}

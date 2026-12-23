@@ -1,0 +1,23 @@
+{
+ "titulo": "TRAMPOSO",
+ "fecha": "2027-02-06",
+ "hora": "21:30",
+ "precio_min": 10.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/tramposo/",
+ "url": "https://elperroclub.es/evento/tramposo/",
+ "imagen": "https://elperroclub.es/wp-content/uploads/2026/12/TRAMPOSO-277.png",
+ "generos": [
+  "Indie",
+  "Pop",
+  "Rock"
+ ],
+ "descripcion": "¿Te fiarías de alguien que se hace llamar TRAMPOSO? El proyecto musical de Aarón Aguilera combina guitarras rock, melodías pop y una voz vulnerable y visceral, con un sonido que mira de reojo a los 2000. Canciones donde la melancolía convive con la ironía y que encuentran en el directo su versión más eléctrica y enérgica. Un concierto en el que el público viene a completar lo que empieza sobre el escenario.\n\n21:30 hs. Anticipadas 10€ – Taquilla 12€",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-02-06-tramposo"
+}
