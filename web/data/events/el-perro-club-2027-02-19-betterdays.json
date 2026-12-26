@@ -1,0 +1,21 @@
+{
+ "titulo": "BETTERDAYS",
+ "fecha": "2027-02-19",
+ "hora": "21:30",
+ "precio_min": 8.0,
+ "precio_max": 10.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/betterdays-rock/",
+ "url": "https://elperroclub.es/evento/betterdays-rock/",
+ "imagen": "https://elperroclub.es/wp-content/uploads/2026/12/BETTERDAYS-277.png",
+ "generos": [
+  "Rock"
+ ],
+ "descripcion": "BetterDays es una banda de rock con una sólida trayectoria y una amplia experiencia en directo, habitual de los principales escenarios del circuito madrileño.\n\nCon la energía, la contundencia y la actitud que definen al género, BetterDays reivindica la esencia del rock en su estado más puro.\n\nUna noche para disfrutar de la fuerza de las guitarras, la música en directo y el espíritu del auténtico rock & roll.\n\n21:30 hs. Anticipadas 8€ – Taquilla 10€",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-02-19-betterdays"
+}
