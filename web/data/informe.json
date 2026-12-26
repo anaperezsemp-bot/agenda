@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T23:01:34+00:00",
+ "generado": "2026-12-26T06:03:30+00:00",
  "salas": [
   {
    "sala": "Café La Palma",
@@ -9,17 +9,17 @@
   {
    "sala": "La Riviera",
    "conciertos": 106,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='salariviera.com', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='salariviera.com', port=443) at 0x7fa995324050>, 'Connection to salariviera.com timed out. (connect timeout=30)'))"
+   "error": null
   },
   {
    "sala": "El Perro Club",
    "conciertos": 36,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='elperroclub.es', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='elperroclub.es', port=443) at 0x7fa995325580>, 'Connection to elperroclub.es timed out. (connect timeout=30)'))"
+   "error": null
   },
   {
    "sala": "Maravillas Club",
    "conciertos": 5,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "error": null
   }
  ]
 }
