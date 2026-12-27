@@ -1,0 +1,22 @@
+{
+ "titulo": "CARAVANA SAN VICENTE",
+ "fecha": "2027-01-22",
+ "hora": "21:30",
+ "precio_min": 10.0,
+ "precio_max": 12.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/caravana-san-vicente-folk-rock-alternativo/",
+ "url": "https://elperroclub.es/evento/caravana-san-vicente-folk-rock-alternativo/",
+ "imagen": "https://elperroclub.es/wp-content/uploads/2026/12/caravana-san-vicente-277.png",
+ "generos": [
+  "Folk",
+  "Rock"
+ ],
+ "descripcion": "Aitor Castell es una de las voces más singulares y difíciles de encasillar dentro de la música española. Con más de una década de trayectoria, varios discos, bandas sonoras y colaboraciones, el artista menorquín ha construido un universo sonoro propio, marcado por la personalidad y la coherencia artística.\n\nSu propuesta, a medio camino entre el folk y el rock alternativo, se define por una narrativa musical que se descubre en la escucha.\n\nEn esta ocasión se presenta en El Perro acompañado por CARAVANA SAN VICENTE.\n\n21:00 hs. Anticipadas 10€ – Taquilla 12€",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-01-22-caravana-san-vicente"
+}
