@@ -1,0 +1,18 @@
+{
+ "titulo": "URU",
+ "fecha": "2027-02-07",
+ "hora": "21:00",
+ "precio_min": 8.0,
+ "precio_max": 8.0,
+ "agotado": false,
+ "url_entradas": "https://entradas.cafelapalma.com/uru-07-feb-madrid-entradas",
+ "url": "https://cafelapalma.com/programacion/uru/",
+ "imagen": "https://cafelapalma.com/wp-content/uploads/2026/12/FRONT-URU.webp",
+ "generos": [],
+ "descripcion": "@ \n\n + gg Early Bird | 10€ General\n\nURU es el proyecto de Bruno Candela, artista criado en Valencia y afincado en Madrid. Independiente desde 2020, haciendo música urbana desde su lado más personal y romántico, encontrando la belleza en los momentos más cotidianos.\n\nSu último trabajo, «Amor Amor», lanzado el 31 de julio de 2026, es su trabajo más personal. Reivindicando el amor como algo de lo que sentirse orgulloso y explorando tanto la ilusión de enamorarse como la nostalgia y el riesgo que implica mostrarse vulnerable. El domingo 7 de febrero, en Café La Palma, URU cierra esta etapa y abre paso a un nuevo proyecto.\n\nEscucha a Uru",
+ "categorias": [
+  "Concierto"
+ ],
+ "sala": "cafe-la-palma",
+ "id": "cafe-la-palma-2027-02-07-uru"
+}
