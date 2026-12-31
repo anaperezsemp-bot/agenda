@@ -1,0 +1,21 @@
+{
+ "titulo": "JESÚS VIÑAS",
+ "fecha": "2027-04-03",
+ "hora": "21:30",
+ "precio_min": 12.0,
+ "precio_max": 15.0,
+ "agotado": false,
+ "url_entradas": "https://elperroclub.es/evento/jesus-vinas-rock/",
+ "url": "https://elperroclub.es/evento/jesus-vinas-rock/",
+ "imagen": null,
+ "generos": [
+  "Rock"
+ ],
+ "descripcion": "Jesús Viñas es compositor, cantante y pianista. Nació en Sevilla, creció en Zaragoza y vive en Madrid.Ha liderado 5 SinMás, Los Chicos Voodoo, Gran Carvin y Mujer Cometa. Entre esos proyectos y su carrera en solitario ha grabado más de ocho discos de estudio, entre ellos Siempre hacia delante, El Hombre Bala y Mujer Cometa, el EP que lleva el nombre de su última banda.\n\nSu trayectoria suma seis nominaciones a los Premios de la Música Aragonesa, tres de ellas por canciones en aragonés. Autor del poemario El peso del mundo, Viñas ha impartido talleres de composición en el programa 12 Lunas del Ayuntamiento de Zaragoza y ha sido profesor en varios turnos de Rock Camp.\n\n21:30 hs. Anticipadas 12€ – Taquilla 15€",
+ "categorias": [
+  "Conciertos",
+  "Conciertos"
+ ],
+ "sala": "el-perro-club",
+ "id": "el-perro-club-2027-04-03-jesus-vinas"
+}
